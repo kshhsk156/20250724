@@ -1,0 +1,1689 @@
+fileFormatVersion: 2
+guid: dbe7d8c9f2cc0334898c00f75b9b701d
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 1
+    materialSearch: 1
+    materialLocation: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: Bip001Pelvis
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LThigh
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RThigh
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LCalf
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RCalf
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFoot
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFoot
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001Spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001Spine1
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001Neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001Head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LClavicle
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RClavicle
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LUpperArm
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RUpperArm
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LForearm
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RForearm
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LHand
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RHand
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LToe0
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RToe0
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bone_Hair046_L
+      humanName: LeftEye
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bone_Hair050_R
+      humanName: RightEye
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bone_Hair041_M
+      humanName: Jaw
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFinger1
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFinger11
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFinger12
+      humanName: Left Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFinger2
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFinger21
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFinger22
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFinger0
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFinger01
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFinger02
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFinger3
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFinger31
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFinger32
+      humanName: Left Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFinger4
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFinger41
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001LFinger42
+      humanName: Left Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFinger1
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFinger11
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFinger12
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFinger2
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFinger21
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFinger22
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFinger0
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFinger01
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFinger02
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFinger3
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFinger31
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFinger32
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFinger4
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFinger41
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001RFinger42
+      humanName: Right Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip001Spine2
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: Zani(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: r2t1zannimd10011.mo
+      parentName: Zani(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Root
+      parentName: Zani(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000018, y: 0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bip001
+      parentName: Root
+      position: {x: -0.00000001, y: 0.8966567, z: -0.0082851825}
+      rotation: {x: -1.9221343e-13, y: 0.7071063, z: 1.9221313e-13, w: 0.70710737}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bip001Pelvis
+      parentName: Bip001
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000056499994, y: -1, z: 6.0924237e-13, w: -0.0000006556511}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bip001LThigh
+      parentName: Bip001Pelvis
+      position: {x: 0.00000015224636, y: 0.00000012000022, z: 0.07798123}
+      rotation: {x: 0.99978393, y: -0.019208798, z: 0.0011394979, w: 0.00786664}
+      scale: {x: 1.0000011, y: 1.0000005, z: 1.0000006}
+    - name: Bip001LCalf
+      parentName: Bip001LThigh
+      position: {x: -0.0000006550527, y: 0.39555946, z: 0.00000048782914}
+      rotation: {x: 0.000000689318, y: -0.000000037200287, z: 0.05596681, w: 0.99843264}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bip001LFoot
+      parentName: Bip001LCalf
+      position: {x: 0.0000009534363, y: 0.39875335, z: -0.0000011374564}
+      rotation: {x: 0.010097891, y: 0.029111823, z: -0.0748582, w: 0.996718}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Bip001LToe0
+      parentName: Bip001LFoot
+      position: {x: 0.09150972, y: 0.10698867, z: 0.000000031070353}
+      rotation: {x: 0.000000031664968, y: -0.0000000011641532, z: -1, w: 0.000000012718374}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Bip001_L_Knee_F
+      parentName: Bip001LCalf
+      position: {x: 0.00000054706163, y: -0.0000001348251, z: -0.00000054976834}
+      rotation: {x: 0.00000091130266, y: -0.00000013974933, z: -0.6870347, w: -0.7266246}
+      scale: {x: 1.0000004, y: 1.0000001, z: 1.0000004}
+    - name: Bip001_L_Knee_B
+      parentName: Bip001LCalf
+      position: {x: 0.00000054706163, y: -0.0000001348251, z: -0.00000054976834}
+      rotation: {x: 0.000001055629, y: -0.00000021086808, z: -0.6870347, w: -0.72662467}
+      scale: {x: 1.0000002, y: 1, z: 1.0000001}
+    - name: Bip001_L_Calf
+      parentName: Bip001LCalf
+      position: {x: 0.00000054706163, y: -0.0000001348251, z: -0.00000054976834}
+      rotation: {x: -0.00000064213367, y: 0.00000040344398, z: -0.00000071153073, w: 1}
+      scale: {x: 1.0000002, y: 1.0000005, z: 1.0000002}
+    - name: Bip001_L_CalfTwist
+      parentName: Bip001_L_Calf
+      position: {x: -0.000000031549078, y: 0.19937693, z: -0.00000008499914}
+      rotation: {x: 0.000000050498834, y: 0.014599313, z: 0.000000043954696, w: 0.9998934}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Bone_Piao001_L
+      parentName: Bip001LCalf
+      position: {x: -0.029858585, y: 0.22286016, z: 0.0284939}
+      rotation: {x: 0.023262568, y: -0.08767572, z: -0.05641938, w: 0.99427795}
+      scale: {x: 1.0000001, y: 1.0000007, z: 1.0000004}
+    - name: Bone_Piao002_L
+      parentName: Bip001LCalf
+      position: {x: 0.00739698, y: 0.21952146, z: -0.008032875}
+      rotation: {x: 0.06940933, y: 0.8700461, z: -0.029800013, w: 0.487149}
+      scale: {x: 0.9999998, y: 1, z: 1.0000002}
+    - name: Bone_Piao003_L
+      parentName: Bip001LCalf
+      position: {x: -0.056372676, y: 0.22567582, z: -0.022205617}
+      rotation: {x: -0.062871106, y: -0.96366006, z: 0.012292291, w: 0.25933653}
+      scale: {x: 1.0000004, y: 1.0000004, z: 1.0000001}
+    - name: Bip001LThighTwist
+      parentName: Bip001LThigh
+      position: {x: 2.325327e-10, y: 0.0000000014117391, z: -0.00000008998862}
+      rotation: {x: -0.000000026077029, y: -0.0011395012, z: 0.00000018812713, w: 0.99999934}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000001}
+    - name: Bip001LThighTwist1
+      parentName: Bip001LThighTwist
+      position: {x: -0.000000023274824, y: 0.1977796, z: -0.0000000019410729}
+      rotation: {x: -0.0000000017617994, y: 0.0005698239, z: -0.0000000055710436, w: 0.9999999}
+      scale: {x: 1.0000002, y: 1.0000006, z: 1.0000004}
+    - name: Bip001_Leg_L_M
+      parentName: Bip001Pelvis
+      position: {x: 0.00000014224679, y: 0.0000002400002, z: 0.07798146}
+      rotation: {x: 0.7069549, y: -0.01913554, z: -0.70695406, w: -0.00804071}
+      scale: {x: 1.000001, y: 1.0000005, z: 1.0000007}
+    - name: Bip001_Leg_L_F
+      parentName: Bip001Pelvis
+      position: {x: 0.0000006522465, y: 0.00000024000096, z: 0.07798137}
+      rotation: {x: 0.019216813, y: 0.9997845, z: -0.007845285, w: -0.000000442461}
+      scale: {x: 1.000001, y: 1.0000001, z: 1.0000007}
+    - name: Bip001_Leg_L_B
+      parentName: Bip001Pelvis
+      position: {x: 0.0000004422466, y: 0.00000024000065, z: 0.07798139}
+      rotation: {x: 0.019135289, y: 0.7069543, z: 0.008040638, w: -0.70695466}
+      scale: {x: 1.0000006, y: 1.0000002, z: 1.0000007}
+    - name: Bip001RThigh
+      parentName: Bip001Pelvis
+      position: {x: -0.00000007224636, y: -0.0000001200001, z: -0.07798123}
+      rotation: {x: 0.999784, y: -0.019208914, z: -0.0011411054, w: -0.007865356}
+      scale: {x: 1.0000011, y: 1.0000002, z: 1.0000005}
+    - name: Bip001RCalf
+      parentName: Bip001RThigh
+      position: {x: -0.0000005760241, y: 0.39555925, z: 0.0000005248434}
+      rotation: {x: 0.00000065663585, y: 0.0000001457376, z: 0.055966716, w: 0.99843264}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bip001RFoot
+      parentName: Bip001RCalf
+      position: {x: 0.0000010096438, y: 0.3987535, z: -0.0000010746248}
+      rotation: {x: -0.010099284, y: -0.029111775, z: -0.07485805, w: 0.996718}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000002}
+    - name: Bip001RToe0
+      parentName: Bip001RFoot
+      position: {x: 0.09150977, y: 0.10698862, z: -0.000000034796244}
+      rotation: {x: 0.0000000012805682, y: 9.3132235e-10, z: -1, w: 7.566994e-10}
+      scale: {x: 1.0000004, y: 1, z: 1.0000002}
+    - name: Bip001_R_Knee_F
+      parentName: Bip001RCalf
+      position: {x: 0.00000055964955, y: 0.000000028709634, z: -0.0000004929176}
+      rotation: {x: 0.00000007983099, y: -0.0000010107227, z: -0.68703616, w: -0.7266232}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000001}
+    - name: Bip001_R_Knee_B
+      parentName: Bip001RCalf
+      position: {x: 0.00000055964955, y: 0.000000028709634, z: -0.0000004929176}
+      rotation: {x: -0.000000007180801, y: -0.0000009738101, z: -0.6870362, w: -0.7266233}
+      scale: {x: 0.99999994, y: 1, z: 1.0000001}
+    - name: Bip001_R_Calf
+      parentName: Bip001RCalf
+      position: {x: 0.00000057818005, y: 0.000000085302446, z: -0.0000005738736}
+      rotation: {x: -0.00000058750544, y: 0.0000011850956, z: -0.00000059977253, w: 1}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000001}
+    - name: Bip001_R_CalfTwist
+      parentName: Bip001_R_Calf
+      position: {x: 0.0000000070181576, y: 0.19937694, z: 0.0000000066860855}
+      rotation: {x: 0.000000053527273, y: -0.014600037, z: 0.000000045633968, w: 0.9998934}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000004}
+    - name: Bone_Piao005_R
+      parentName: Bip001RCalf
+      position: {x: 0.0073967734, y: 0.21952173, z: 0.008030987}
+      rotation: {x: 0.02979848, y: 0.48714802, z: -0.0694102, w: 0.8700467}
+      scale: {x: 1, y: 1.0000004, z: 1}
+    - name: Bone_Piao004_R
+      parentName: Bip001RCalf
+      position: {x: -0.029858686, y: 0.2228603, z: -0.028495926}
+      rotation: {x: -0.056419548, y: -0.9942781, z: 0.023264317, w: 0.08767461}
+      scale: {x: 1.0000002, y: 1.0000007, z: 1.0000004}
+    - name: Bone_Piao006_R
+      parentName: Bip001RCalf
+      position: {x: -0.056372922, y: 0.22567613, z: 0.022203535}
+      rotation: {x: 0.012291092, y: -0.25933728, z: -0.062870614, w: 0.96365994}
+      scale: {x: 1.0000004, y: 1.0000007, z: 1.0000002}
+    - name: Bip001RThighTwist
+      parentName: Bip001RThigh
+      position: {x: 2.064718e-10, y: 0.0000000012546867, z: 0.00000007998988}
+      rotation: {x: 0.00000006053596, y: 0.0011412889, z: 0.00000034645197, w: 0.99999934}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Bip001RThighTwist1
+      parentName: Bip001RThighTwist
+      position: {x: 0.000000027659718, y: 0.19777969, z: 0.000000072849694}
+      rotation: {x: -0.000000029859706, y: -0.0005705696, z: -0.00000012293415, w: 0.9999999}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000002}
+    - name: Bip001_Leg_R_M
+      parentName: Bip001Pelvis
+      position: {x: -0.000000072246145, y: -0.0000002400001, z: -0.077981226}
+      rotation: {x: 0.70695347, y: -0.019134099, z: 0.7069555, w: 0.008041961}
+      scale: {x: 1.0000017, y: 1.0000008, z: 1.0000004}
+    - name: Bip001_Leg_R_F
+      parentName: Bip001Pelvis
+      position: {x: 0.000000417754, y: -0.00000035999938, z: -0.07798123}
+      rotation: {x: 0.019216586, y: 0.99978465, z: 0.007843409, w: 0.0000011580003}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000002}
+    - name: Bip001_Leg_R_B
+      parentName: Bip001Pelvis
+      position: {x: 0.00000035775403, y: -0.00000035999946, z: -0.077981226}
+      rotation: {x: 0.008041831, y: 0.70695525, z: 0.01913435, w: -0.7069537}
+      scale: {x: 1.0000008, y: 1.0000001, z: 1.0000007}
+    - name: Bone_Pelvis_M
+      parentName: Bip001Pelvis
+      position: {x: 0.008284859, y: -0.026656738, z: -0.000000063611736}
+      rotation: {x: -0.00000006999556, y: 1, z: -0.000002979997, w: 0.0000015795245}
+      scale: {x: 1.0000005, y: 1, z: 1.0000005}
+    - name: Bip001Spine
+      parentName: Bip001Pelvis
+      position: {x: -0.00008217372, y: 0.05618721, z: -0.00000007976604}
+      rotation: {x: -0.00000069339796, y: 0.0000020558941, z: -0.037682176, w: 0.9992898}
+      scale: {x: 1.0000005, y: 0.99999994, z: 1.0000005}
+    - name: Bone_Piao040_R
+      parentName: Bip001Spine
+      position: {x: 0.0004471241, y: 0.050743595, z: -0.119498}
+      rotation: {x: 0.5960172, y: 0.40057775, z: 0.60589606, w: 0.34233156}
+      scale: {x: 1.0000007, y: 1.0000002, z: 0.9999997}
+    - name: Bone_Piao053_R
+      parentName: Bone_Piao040_R
+      position: {x: 0.021883627, y: 0.0023889367, z: -0.029596606}
+      rotation: {x: 0.14923519, y: -0.9009403, z: -0.15297279, w: 0.37767017}
+      scale: {x: 0.9999998, y: 0.9999996, z: 0.9999995}
+    - name: Bone_Piao054_R
+      parentName: Bone_Piao040_R
+      position: {x: 0.021112058, y: 0.0017998293, z: 0.025930287}
+      rotation: {x: 0.13017537, y: -0.8380465, z: 0.20885824, w: -0.48694023}
+      scale: {x: 0.9999996, y: 0.9999997, z: 0.9999997}
+    - name: Bone_Piao045_R
+      parentName: Bone_Piao040_R
+      position: {x: -0.039729483, y: 0.0020770514, z: 0.0016262607}
+      rotation: {x: 0.35161012, y: -0.3538463, z: 0.58778584, w: 0.6369231}
+      scale: {x: 1.0000001, y: 0.9999998, z: 0.99999994}
+    - name: Bone_Piao046_R
+      parentName: Bone_Piao045_R
+      position: {x: -0.000000010124097, y: 0.05216234, z: -0.000000017234857}
+      rotation: {x: -0.035166446, y: -0.0028090924, z: -0.032366145, w: 0.99885327}
+      scale: {x: 0.9999998, y: 0.9999997, z: 0.9999998}
+    - name: Bone_Piao051_R
+      parentName: Bone_Piao046_R
+      position: {x: 0.000000018356523, y: 0.06621686, z: 0.000000025181087}
+      rotation: {x: -0.06470122, y: -0.009309129, z: -0.107738115, w: 0.99202806}
+      scale: {x: 1.0000004, y: 1.0000005, z: 0.99999994}
+    - name: Bone_Piao067_R
+      parentName: Bip001Spine
+      position: {x: -0.042338625, y: 0.08664996, z: -0.07980213}
+      rotation: {x: 0.8637858, y: -0.05128015, z: -0.43282413, w: -0.25279957}
+      scale: {x: 0.9999994, y: 1.0000002, z: 0.9999996}
+    - name: Bone_Piao068_R
+      parentName: Bone_Piao067_R
+      position: {x: -0.00000002741862, y: 0.042337365, z: -0.000000015876894}
+      rotation: {x: -0.070981115, y: 0.0000005438924, z: 0.00000008568168, w: 0.9974777}
+      scale: {x: 0.99999994, y: 1.0000006, z: 1.0000002}
+    - name: Bone_Piao069_R
+      parentName: Bone_Piao068_R
+      position: {x: -0.00000027458807, y: 0.057902277, z: -0.000000021314246}
+      rotation: {x: -0.0618477, y: 0.000005229812, z: 0.0000005183304, w: 0.9980857}
+      scale: {x: 0.9999998, y: 0.9999998, z: 0.9999998}
+    - name: Bone_Piao070_R
+      parentName: Bone_Piao069_R
+      position: {x: -0.000000005782074, y: 0.094639815, z: -0.000000003849026}
+      rotation: {x: -0.058253773, y: 0.0000022462477, z: 0.0000013844481, w: 0.99830186}
+      scale: {x: 0.9999999, y: 1.0000001, z: 0.9999999}
+    - name: Bone_Piao071_R
+      parentName: Bone_Piao070_R
+      position: {x: -0.000000027499905, y: 0.124986134, z: 0.00000003655813}
+      rotation: {x: -0.040845193, y: 0.0000061833057, z: -0.0000043780833, w: 0.99916553}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000002}
+    - name: Bone_Piao072_R
+      parentName: Bone_Piao071_R
+      position: {x: 0.000000019384867, y: 0.12660718, z: 0.00000002108018}
+      rotation: {x: -0.027173417, y: 0.000005647008, z: -0.0000027178278, w: 0.99963075}
+      scale: {x: 0.9999999, y: 1.0000001, z: 1}
+    - name: Bone_Piao073_R
+      parentName: Bone_Piao072_R
+      position: {x: -0.00000063749684, y: 0.107635155, z: 0.00000006687433}
+      rotation: {x: -0.039406482, y: 0.0000019769373, z: 0.0000043705613, w: 0.9992233}
+      scale: {x: 1.0000001, y: 1.0000005, z: 1.0000005}
+    - name: Bone_Piao081_M
+      parentName: Bip001Spine
+      position: {x: -0.09730142, y: 0.019423075, z: -0.000000096793}
+      rotation: {x: 0.63078314, y: -0.3195512, z: -0.6307825, w: -0.31955147}
+      scale: {x: 0.9999998, y: 1.0000002, z: 1.0000002}
+    - name: Bone_Piao082_M
+      parentName: Bone_Piao081_M
+      position: {x: -0.0000015926973, y: 0.039588876, z: 0.00000064168574}
+      rotation: {x: -0.2613625, y: -0.000003889203, z: 0.0000024437904, w: -0.9652408}
+      scale: {x: 1, y: 0.9999997, z: 1.0000001}
+    - name: Bone_Piao083_M
+      parentName: Bone_Piao082_M
+      position: {x: -0.000000010609138, y: 0.07161046, z: 0.00000023295391}
+      rotation: {x: 0.0019784272, y: 0.000000050370318, z: 0.0000011367224, w: 0.9999981}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Bone_Piao084_M
+      parentName: Bone_Piao083_M
+      position: {x: 0.00000022306068, y: 0.09164811, z: -0.0000003565958}
+      rotation: {x: 0.0029941644, y: -0.000000015684607, z: -0.0000013745879, w: 0.9999955}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: Bone_Piao085_M
+      parentName: Bone_Piao084_M
+      position: {x: -0.000000019447631, y: 0.09429065, z: -0.000000005401853}
+      rotation: {x: 0.0039942255, y: -0.000000045232024, z: 0.0000005236341, w: 0.999992}
+      scale: {x: 1, y: 1.0000004, z: 1.0000004}
+    - name: Bone_Piao086_M
+      parentName: Bone_Piao085_M
+      position: {x: 0.000000018590464, y: 0.102076985, z: 0.00000024302128}
+      rotation: {x: 0.0035866722, y: 0.000000010618197, z: -0.00000026746054, w: 0.9999936}
+      scale: {x: 1, y: 1.0000004, z: 1.0000002}
+    - name: Bone_Piao087_M
+      parentName: Bone_Piao086_M
+      position: {x: 0.000000037088494, y: 0.09979049, z: 0.00000017467444}
+      rotation: {x: 0.0011062373, y: -0.000000064786526, z: 0.0000007974377, w: 0.9999994}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: Bone_Piao088_M
+      parentName: Bone_Piao087_M
+      position: {x: 0.00000017504534, y: 0.09247828, z: 0.00000017695056}
+      rotation: {x: 0.00038293673, y: -0.00000018503599, z: -0.0000010305073, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bone_Piao089_M
+      parentName: Bone_Piao088_M
+      position: {x: -0.0000000017412874, y: 0.088246, z: -0.00000011519606}
+      rotation: {x: 0.00019334738, y: 0.000000015153043, z: 0.00000064733337, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: Bone_Piao090_M
+      parentName: Bone_Piao089_M
+      position: {x: 0.0000000053180798, y: 0.077765875, z: -0.00000024091642}
+      rotation: {x: 0.00007862802, y: 0.0000002847749, z: 0.000000073799896, w: 1}
+      scale: {x: 1, y: 0.9999997, z: 0.9999998}
+    - name: Bone_Piao091_M
+      parentName: Bone_Piao090_M
+      position: {x: 0.000000069216235, y: 0.05638504, z: -0.00000071655427}
+      rotation: {x: 0.00003192119, y: -0.000000008397647, z: -0.00000067944603, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: Bone_Piao092_M
+      parentName: Bone_Piao091_M
+      position: {x: -0.00000007838901, y: 0.05540687, z: 0.0000001278185}
+      rotation: {x: 0.000015915122, y: 0.00000006961086, z: -0.00000008185787, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: Bip001Spine1
+      parentName: Bip001Spine
+      position: {x: -0.000073628216, y: 0.10352581, z: -0.0000000025414513}
+      rotation: {x: -0.00000014480582, y: 0.000000017651473, z: 0.058141503, w: 0.9983084}
+      scale: {x: 1.0000001, y: 0.9999999, z: 1.0000002}
+    - name: Bone_Piao042_L
+      parentName: Bip001Spine1
+      position: {x: 0.048309598, y: 0.05420673, z: 0.08066396}
+      rotation: {x: 0.04880016, y: 0.9395489, z: -0.024779685, w: -0.33801246}
+      scale: {x: 0.99999934, y: 0.99999994, z: 0.99999934}
+    - name: Bone_Piao041_L
+      parentName: Bip001Spine1
+      position: {x: 0.07181362, y: 0.04855787, z: 0.052809633}
+      rotation: {x: 0.03890735, y: 0.835858, z: -0.020447329, w: -0.5471834}
+      scale: {x: 0.9999998, y: 0.99999994, z: 0.99999994}
+    - name: Bip001Spine2
+      parentName: Bip001Spine1
+      position: {x: -0.00011902142, y: 0.093097106, z: 0.0000000060782366}
+      rotation: {x: -0.00000018824201, y: 0.000000056982163, z: 0.052458324, w: 0.99862313}
+      scale: {x: 1.0000005, y: 0.9999999, z: 1.0000004}
+    - name: Bip001RClavicle
+      parentName: Bip001Spine2
+      position: {x: -0.034755237, y: 0.16201635, z: -0.02406795}
+      rotation: {x: -0.0002806466, y: 0.7071066, z: -0.7071069, w: 0.00028255582}
+      scale: {x: 0.99999994, y: 0.9999998, z: 1.0000008}
+    - name: Bip001RUpperArm
+      parentName: Bip001RClavicle
+      position: {x: -0.0000000015542445, y: 0.070641056, z: -0.000000007715997}
+      rotation: {x: 0.019273179, y: 0.07240264, z: 0.000094955285, w: 0.9971893}
+      scale: {x: 1, y: 1.0000004, z: 1}
+    - name: Bip001RForearm
+      parentName: Bip001RUpperArm
+      position: {x: -0.000000026491607, y: 0.22090185, z: -0.000000017864597}
+      rotation: {x: -0.013749392, y: -0.0017564363, z: 0.035244066, w: 0.9992826}
+      scale: {x: 1, y: 1.0000002, z: 1.0000002}
+    - name: Bip001RHand
+      parentName: Bip001RForearm
+      position: {x: 0.00000001177804, y: 0.21920125, z: -0.00000007175788}
+      rotation: {x: 0.6970837, y: 0.28774658, z: -0.55854344, w: -0.34540632}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Bip001RFinger0
+      parentName: Bip001RHand
+      position: {x: 0.0027480945, y: -0.00315219, z: 0.0048277536}
+      rotation: {x: -0.7579561, y: -0.4425703, z: -0.3532916, w: -0.32375783}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1}
+    - name: Bip001RFinger01
+      parentName: Bip001RFinger0
+      position: {x: -0.0000000020341169, y: 0.04697581, z: 0.0000000074106206}
+      rotation: {x: -0.00000008940692, y: -0.00000019371498, z: -0.03251214, w: 0.9994713}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000005}
+    - name: Bip001RFinger02
+      parentName: Bip001RFinger01
+      position: {x: -0.000000012284425, y: 0.021703944, z: -0.000000052613753}
+      rotation: {x: -0.00000017894268, y: 0.00000017322886, z: -0.008008776, w: 0.99996793}
+      scale: {x: 1.0000002, y: 0.99999994, z: 1.0000002}
+    - name: Bip001RFinger1
+      parentName: Bip001RHand
+      position: {x: -0.0028863165, y: 0.05839193, z: 0.02502317}
+      rotation: {x: 0.6927628, y: -0.0130820945, z: 0.100587994, w: 0.71399635}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1}
+    - name: Bip001RFinger11
+      parentName: Bip001RFinger1
+      position: {x: -0.0000000050172515, y: 0.029253382, z: -4.478431e-10}
+      rotation: {x: -0.00000014901151, y: 0.0000003352759, z: -0.04071007, w: 0.99917096}
+      scale: {x: 1.000001, y: 1.0000008, z: 0.99999994}
+    - name: Bip001RFinger12
+      parentName: Bip001RFinger11
+      position: {x: -0.000000015164202, y: 0.02203371, z: 0.0000000101153494}
+      rotation: {x: -0.000000021876529, y: -0.0000007953861, z: -0.060274146, w: 0.99818194}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: Bip001RFinger2
+      parentName: Bip001RHand
+      position: {x: -0.0044807266, y: 0.059567064, z: 0.010141795}
+      rotation: {x: 0.7082146, y: -0.027976284, z: -0.46007967, w: 0.5347674}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1}
+    - name: Bip001RFinger21
+      parentName: Bip001RFinger2
+      position: {x: -0.000000057755063, y: 0.033962645, z: 0.000000012143602}
+      rotation: {x: 0.00000020861613, y: -0.0000005243343, z: -0.035912544, w: 0.999355}
+      scale: {x: 1.0000002, y: 1.0000005, z: 0.99999994}
+    - name: Bip001RFinger22
+      parentName: Bip001RFinger21
+      position: {x: 0.000000032248852, y: 0.024433725, z: -0.000000005857347}
+      rotation: {x: -0.00000007540379, y: 0.0000012475266, z: -0.09768006, w: 0.9952179}
+      scale: {x: 1.0000007, y: 1.0000008, z: 0.9999998}
+    - name: Bip001RFinger3
+      parentName: Bip001RHand
+      position: {x: -0.0033746117, y: 0.058472335, z: -0.0039355787}
+      rotation: {x: 0.6725698, y: -0.063495256, z: -0.51119435, w: 0.5313178}
+      scale: {x: 1.0000004, y: 1.0000005, z: 1}
+    - name: Bip001RFinger31
+      parentName: Bip001RFinger3
+      position: {x: -0.000000002786916, y: 0.029565088, z: 0.0000000022900897}
+      rotation: {x: 0.000002801416, y: -0.0000035874516, z: -0.03615608, w: 0.9993462}
+      scale: {x: 0.9999996, y: 1.0000001, z: 0.99999994}
+    - name: Bip001RFinger32
+      parentName: Bip001RFinger31
+      position: {x: -0.000000026652048, y: 0.02125101, z: -0.0000000105759055}
+      rotation: {x: -0.00000067678604, y: 0.000003585004, z: -0.16361134, w: 0.98652494}
+      scale: {x: 0.9999998, y: 1.0000001, z: 1}
+    - name: Bip001RFinger4
+      parentName: Bip001RHand
+      position: {x: 0.0010662752, y: 0.056078453, z: -0.016391944}
+      rotation: {x: 0.6436762, y: -0.0929726, z: -0.54808617, w: 0.5259645}
+      scale: {x: 1.0000004, y: 1.0000005, z: 1.0000001}
+    - name: Bip001RFinger41
+      parentName: Bip001RFinger4
+      position: {x: 0.000000023589122, y: 0.02094882, z: 0.000000002551287}
+      rotation: {x: -0.0000030994393, y: -0.0000020675345, z: -0.034692932, w: 0.999398}
+      scale: {x: 0.9999996, y: 0.99999994, z: 0.99999994}
+    - name: Bip001RFinger42
+      parentName: Bip001RFinger41
+      position: {x: -0.000000024649925, y: 0.0172859, z: -0.00000000998546}
+      rotation: {x: -0.00000024988088, y: 0.0000002205027, z: -0.1655631, w: 0.9861992}
+      scale: {x: 0.9999998, y: 1.0000002, z: 0.99999994}
+    - name: Bip001RForeTwist
+      parentName: Bip001RForearm
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.0000003407935, y: 0.037043393, z: 0.00000001775652, w: 0.9993137}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bip001RForeTwist1
+      parentName: Bip001RForeTwist
+      position: {x: 0.000000009019676, y: 0.109600574, z: -0.000000037568064}
+      rotation: {x: 0.00000017804086, y: 0.037042733, z: -0.00000009717264, w: 0.99931365}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Bone_HandTwist_R
+      parentName: Bip001RForeTwist1
+      position: {x: -0.000000104213356, y: 0.08499983, z: -0.00000014457612}
+      rotation: {x: 0.000000082839485, y: -0.00000043213356, z: -0.00000024786684, w: 1}
+      scale: {x: 1.0000004, y: 1.0000004, z: 1.0000002}
+    - name: Bip001_R_Elbow_F
+      parentName: Bip001RForearm
+      position: {x: -0.00000019992709, y: 0.00000003641715, z: 0.00000003468361}
+      rotation: {x: 0.0000025991485, y: -0.0000034698953, z: 0.6608006, w: 0.7505616}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1.0000002}
+    - name: Bip001_R_Elbow_B
+      parentName: Bip001RForearm
+      position: {x: -0.000000019643807, y: -0.000000023241215, z: 0.000000040914138}
+      rotation: {x: -0.0000031320549, y: 0.0000045853903, z: 0.6607997, w: 0.7505623}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1}
+    - name: Bone_Piao011_R
+      parentName: Bip001RForearm
+      position: {x: 0.0036945613, y: 0.103516564, z: -0.03171546}
+      rotation: {x: 0.008700328, y: 0.9558536, z: 0.2936251, w: 0.007251892}
+      scale: {x: 1.0000006, y: 1.0000007, z: 1.0000004}
+    - name: Bip001RUpArmTwist
+      parentName: Bip001RUpperArm
+      position: {x: 0.000000007414092, y: -0.000000023123679, z: 0.000000033321562}
+      rotation: {x: -0.00000032782557, y: 0.07238215, z: -0.0000000023801479, w: -0.997377}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Bip001RUpArmTwist1
+      parentName: Bip001RUpArmTwist
+      position: {x: -0.000000017684968, y: 0.07363389, z: -0.00000025187015}
+      rotation: {x: -0.000000109576476, y: 0.023904804, z: 0.00000013497375, w: 0.99971426}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000002}
+    - name: Bip001RUpArmTwist2
+      parentName: Bip001RUpArmTwist1
+      position: {x: -0.000000012075663, y: 0.07363399, z: 0.000000049580226}
+      rotation: {x: 0.00000017863296, y: -0.023904748, z: 0.000000060613274, w: -0.9997143}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000002}
+    - name: Bone_Piao056_R
+      parentName: Bip001RUpperArm
+      position: {x: 0.002541251, y: 0.069762394, z: -0.035170488}
+      rotation: {x: 0.004654718, y: 0.99992853, z: -0.008440643, w: 0.0070847347}
+      scale: {x: 0.9999998, y: 0.99999994, z: 1.0000002}
+    - name: Bone_Piao027_R
+      parentName: Bip001RUpperArm
+      position: {x: 0.00054974935, y: -0.03107925, z: -0.013894858}
+      rotation: {x: -0.25758496, y: 0.7068525, z: 0.26629314, w: -0.60257584}
+      scale: {x: 1.0000001, y: 1.0000005, z: 0.99999994}
+    - name: Bone_Piao029_R
+      parentName: Bip001RClavicle
+      position: {x: 0.040394377, y: 0.03442538, z: -0.0043023466}
+      rotation: {x: 0.5356181, y: 0.7043254, z: 0.33864728, w: 0.3199329}
+      scale: {x: 0.99999994, y: 0.9999998, z: 0.9999998}
+    - name: Bone_Piao030_R
+      parentName: Bone_Piao029_R
+      position: {x: 0.000000025182649, y: 0.039534666, z: -0.000000023540975}
+      rotation: {x: -0.058373377, y: -0.00000035762787, z: -0.0000016093254, w: 0.99829483}
+      scale: {x: 0.99999994, y: 1.0000001, z: 0.9999997}
+    - name: Bone_Piao031_R
+      parentName: Bone_Piao030_R
+      position: {x: -0.000000040319122, y: 0.046481203, z: 0.0000007381936}
+      rotation: {x: -0.02934952, y: -0.000003933148, z: -0.0000004291361, w: 0.9995693}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Bone_Piao034_R
+      parentName: Bone_Piao031_R
+      position: {x: -0.012567973, y: -0.00000004563974, z: 0.00000009205946}
+      rotation: {x: -0.00000048283886, y: 0.00000009499295, z: -1, w: -0.000000047269534}
+      scale: {x: 1.0000002, y: 1, z: 1.0000005}
+    - name: Bone_Piao012_R
+      parentName: Bone_Piao031_R
+      position: {x: 0.04762355, y: 0.049373668, z: -0.005441117}
+      rotation: {x: 0.0014883742, y: 0.048340123, z: -0.08055061, w: 0.99557656}
+      scale: {x: 1, y: 1.0000005, z: 1.0000006}
+    - name: Bone_Piao013_R
+      parentName: Bone_Piao012_R
+      position: {x: -0.0000000699107, y: 0.0704752, z: 0.000000010589163}
+      rotation: {x: -0.00000012828966, y: 0.00000054761756, z: 0.00000015023393, w: 1}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000005}
+    - name: Bone_Piao014_R
+      parentName: Bone_Piao013_R
+      position: {x: 0.00000009370222, y: 0.08624292, z: -0.00000026426122}
+      rotation: {x: 0.028807502, y: 0.0000016871807, z: -0.000000049565514, w: 0.99958503}
+      scale: {x: 1, y: 1.0000004, z: 1.0000002}
+    - name: Bone_Piao015_R
+      parentName: Bone_Piao014_R
+      position: {x: -0.00000001629103, y: 0.086311966, z: -0.000000010738424}
+      rotation: {x: 0.028806929, y: -0.000000320844, z: -0.000000088407674, w: 0.999585}
+      scale: {x: 0.99999994, y: 1.0000005, z: 1.0000008}
+    - name: Bone_Piao024_R
+      parentName: Bone_Piao015_R
+      position: {x: -0.0000000742115, y: 0.08347702, z: -0.00000013941089}
+      rotation: {x: 0.028807873, y: 0.0000010045959, z: 0.0000009321114, w: 0.999585}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000001}
+    - name: Bone_Piao025_R
+      parentName: Bone_Piao024_R
+      position: {x: -0.000000011962811, y: 0.093662724, z: 0.00000010119319}
+      rotation: {x: 0.028807152, y: 0.0000011074151, z: -0.000000109718464, w: 0.999585}
+      scale: {x: 1.0000001, y: 0.9999998, z: 1.0000002}
+    - name: Bone_Piao016_R
+      parentName: Bone_Piao031_R
+      position: {x: -0.033753335, y: 0.049187634, z: -0.015758045}
+      rotation: {x: -0.010749935, y: 0.0007593419, z: 0.017190622, w: 0.9997942}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000006}
+    - name: Bone_Piao017_R
+      parentName: Bone_Piao016_R
+      position: {x: -0.000000043201176, y: 0.070475526, z: 0.000000064217815}
+      rotation: {x: -0.00000021420414, y: 0.00001340103, z: 0.0000005154842, w: 1}
+      scale: {x: 0.99999994, y: 1.0000007, z: 1.0000005}
+    - name: Bone_Piao018_R
+      parentName: Bone_Piao017_R
+      position: {x: 0.00000007393409, y: 0.08624344, z: -0.00000014651364}
+      rotation: {x: -0.0000000484205, y: 0.000016144122, z: 0.0000000058680767, w: 1}
+      scale: {x: 1, y: 1.0000004, z: 1.0000004}
+    - name: Bone_Piao019_R
+      parentName: Bone_Piao018_R
+      position: {x: -0.000000043327862, y: 0.08631156, z: 0.00000005687566}
+      rotation: {x: 0.00000021049323, y: 0.000026416263, z: -0.000000021508132, w: 1}
+      scale: {x: 1, y: 1.0000007, z: 1.000001}
+    - name: Bone_Piao033_R
+      parentName: Bone_Piao030_R
+      position: {x: -0.012567995, y: -0.0000001371176, z: 0.00000006818703}
+      rotation: {x: -0.000000018355122, y: 0.000000018625853, z: -1, w: -0.000000058633102}
+      scale: {x: 1.0000001, y: 1, z: 0.99999994}
+    - name: Bone_Piao032_R
+      parentName: Bone_Piao029_R
+      position: {x: -0.012567952, y: -0.000000025534924, z: 0.00000018775101}
+      rotation: {x: 0.000000029802319, y: -0.000000014901159, z: -1, w: 0}
+      scale: {x: 1, y: 0.99999994, z: 0.9999998}
+    - name: Bone_Chest001_R
+      parentName: Bip001Spine2
+      position: {x: -0.0060904124, y: 0.055761747, z: -0.031192426}
+      rotation: {x: -0.15493877, y: 0.15051886, z: -0.70031714, w: 0.6803632}
+      scale: {x: 1.0000007, y: 0.9999996, z: 0.99999934}
+    - name: Bone_Chest002_R
+      parentName: Bone_Chest001_R
+      position: {x: 0.0000018845489, y: 0.12950476, z: 0.00000078652647}
+      rotation: {x: -0.025559064, y: -0.075382546, z: 0.94403803, w: 0.32008803}
+      scale: {x: 0.99999994, y: 1.0000002, z: 1}
+    - name: Bone_Chest001_L
+      parentName: Bip001Spine2
+      position: {x: -0.006090541, y: 0.055761646, z: 0.031192381}
+      rotation: {x: -0.15493861, y: 0.15052055, z: 0.70031697, w: -0.68036294}
+      scale: {x: 1.0000008, y: 0.99999946, z: 0.99999946}
+    - name: Bone_Chest002_L
+      parentName: Bone_Chest001_L
+      position: {x: 0.0000018388128, y: 0.12950522, z: -0.00000078439734}
+      rotation: {x: 0.0000018328428, y: 0.00000037252903, z: 0.9470434, w: 0.3211057}
+      scale: {x: 1.0000004, y: 0.99999994, z: 1.0000004}
+    - name: Bone_Piao034_M
+      parentName: Bip001Spine2
+      position: {x: 0.04947567, y: 0.14215963, z: -0.00000017754843}
+      rotation: {x: 0.66101295, y: 0.2510992, z: 0.6610258, w: -0.25110972}
+      scale: {x: 0.9999991, y: 0.9999997, z: 0.99999946}
+    - name: Bone_Piao035_M
+      parentName: Bone_Piao034_M
+      position: {x: -0.00000000992517, y: 0.042109374, z: -0.00000012151358}
+      rotation: {x: -0.00000004470348, y: 0.0000030770893, z: 0.000005036592, w: 1}
+      scale: {x: 0.9999995, y: 0.9999995, z: 0.99999976}
+    - name: Bone_Piao036_M
+      parentName: Bone_Piao035_M
+      position: {x: 0.000000024043265, y: 0.03347018, z: -0.00000012151597}
+      rotation: {x: -0.14426595, y: 0.000006972582, z: -0.0000011064866, w: 0.98953897}
+      scale: {x: 1.0000002, y: 1.0000007, z: 0.99999976}
+    - name: Bone_Piao037_M
+      parentName: Bone_Piao036_M
+      position: {x: 0.000000016265359, y: 0.033717927, z: -0.00000018148658}
+      rotation: {x: -0.20857142, y: 0.0000032983203, z: -0.0000015369158, w: 0.9780072}
+      scale: {x: 1.0000002, y: 1.0000007, z: 0.99999946}
+    - name: Bone_Piao038_M
+      parentName: Bone_Piao037_M
+      position: {x: 0.000000015172397, y: 0.033229765, z: 0.00000006049344}
+      rotation: {x: -0.06172301, y: -0.0000016363812, z: 0.0000010519628, w: 0.9980933}
+      scale: {x: 1.0000005, y: 1.0000005, z: 1}
+    - name: Bone_Piao074_R
+      parentName: Bip001Spine2
+      position: {x: 0.037416924, y: 0.13862759, z: -0.042517003}
+      rotation: {x: -0.2721321, y: 0.6251291, z: 0.6564872, w: -0.32277292}
+      scale: {x: 0.9999996, y: 0.999999, z: 0.99999946}
+    - name: Bone_Piao075_R
+      parentName: Bip001Spine2
+      position: {x: 0.072728716, y: 0.10868782, z: -0.045780793}
+      rotation: {x: -0.27003962, y: 0.6208684, z: 0.66051745, w: -0.32452714}
+      scale: {x: 0.9999997, y: 0.9999992, z: 0.99999994}
+    - name: Bone_Piao076_R
+      parentName: Bip001Spine2
+      position: {x: 0.101899415, y: 0.085000224, z: -0.031209862}
+      rotation: {x: -0.3342527, y: 0.7498511, z: 0.5093955, w: -0.25790453}
+      scale: {x: 0.99999964, y: 0.9999992, z: 0.9999998}
+    - name: Bone_Piao077_R
+      parentName: Bip001Spine2
+      position: {x: 0.09412133, y: 0.09279105, z: -0.010726413}
+      rotation: {x: 0.489493, y: -0.15755552, z: 0.8015058, w: 0.30522326}
+      scale: {x: 0.99999887, y: 0.99999976, z: 0.99999934}
+    - name: Bip001Neck
+      parentName: Bip001Spine2
+      position: {x: -0.018483927, y: 0.19091453, z: 0.000000016114235}
+      rotation: {x: 0.0000005397858, y: -0.00000008055787, z: -0.17174675, w: 0.9851412}
+      scale: {x: 0.9999998, y: 1, z: 0.99999994}
+    - name: Bip001Head
+      parentName: Bip001Neck
+      position: {x: -0.000000022039318, y: 0.08566779, z: -0.000000009995046}
+      rotation: {x: 0.00000038522657, y: 0.00000016978376, z: 0.09947209, w: 0.9950404}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000001}
+    - name: Bone_Hair020_R
+      parentName: Bip001Head
+      position: {x: -0.060334, y: 0.05989591, z: -0.035850525}
+      rotation: {x: 0.8085699, y: 0.0028768785, z: -0.58824664, w: -0.0131246615}
+      scale: {x: 0.9999991, y: 1.0000012, z: 1.0000002}
+    - name: Bone_Hair027_R
+      parentName: Bone_Hair020_R
+      position: {x: -0.00000015995276, y: 0.03698373, z: -0.000000456194}
+      rotation: {x: 0.048303563, y: 0.0000021380692, z: 0.00000019185245, w: 0.9988327}
+      scale: {x: 0.9999999, y: 0.9999997, z: 0.99999994}
+    - name: Bone_Hair028_R
+      parentName: Bone_Hair027_R
+      position: {x: 0.00000011765766, y: 0.0420473, z: 0.00000031688162}
+      rotation: {x: 0.14075586, y: 0.00000038115462, z: 0.0000006073913, w: 0.9900444}
+      scale: {x: 0.9999999, y: 1.0000004, z: 1.0000006}
+    - name: Bone_Hair030_R
+      parentName: Bone_Hair028_R
+      position: {x: -0.00000007575268, y: 0.04959745, z: 0.000000030346573}
+      rotation: {x: 0.11787975, y: -0.00000025977266, z: 0.0000004516035, w: 0.99302787}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: Bone_Hair031_R
+      parentName: Bone_Hair030_R
+      position: {x: 0.0000000049895212, y: 0.05979051, z: -0.000000059371803}
+      rotation: {x: -0.018062904, y: -0.0000016270084, z: -0.0000017603821, w: 0.9998369}
+      scale: {x: 1, y: 1.0000004, z: 1.0000005}
+    - name: Bone_Hair034_R
+      parentName: Bone_Hair028_R
+      position: {x: -0.018701302, y: 0.05668305, z: 0.0017063668}
+      rotation: {x: 0.11711721, y: -0.013389929, z: 0.112792194, w: 0.9866013}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Bone_Hair035_R
+      parentName: Bone_Hair034_R
+      position: {x: 0.000000028409618, y: 0.05374337, z: -0.0000001397056}
+      rotation: {x: -0.000000283122, y: -0.000000023283059, z: 0.000000022351736, w: 1}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000001}
+    - name: Bone_Hair036_L
+      parentName: Bip001Head
+      position: {x: -0.014598094, y: 0.051333766, z: 0.08558863}
+      rotation: {x: 0.113139264, y: 0.073741056, z: -0.98934585, w: -0.054375984}
+      scale: {x: 1.0000008, y: 1.0000004, z: 1.0000051}
+    - name: Bone_Hair037_L
+      parentName: Bone_Hair036_L
+      position: {x: 0.000000021703068, y: 0.035508245, z: 0.000000044300254}
+      rotation: {x: -0.030992795, y: -0.000000049825747, z: -0.000000096857526, w: 0.9995196}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1.0000004}
+    - name: Bone_Hair038_L
+      parentName: Bone_Hair037_L
+      position: {x: 0.0000000038070955, y: 0.045563314, z: 0.00000002621126}
+      rotation: {x: 0.101214625, y: 0.000000412835, z: 0.00000006569736, w: 0.9948647}
+      scale: {x: 1, y: 1.0000004, z: 0.9999998}
+    - name: Bone_Hair039_M
+      parentName: Bip001Head
+      position: {x: 0.07796309, y: 0.08727659, z: -0.010856231}
+      rotation: {x: 0.77826965, y: 0.049131103, z: 0.6247616, w: -0.039440196}
+      scale: {x: 0.9999901, y: 1.0000008, z: 0.9999996}
+    - name: Bone_Hair041_M
+      parentName: Bone_Hair039_M
+      position: {x: 0.0076667266, y: 0.022677526, z: -0.00095656246}
+      rotation: {x: -0.061584726, y: 0.10854516, z: 0.0067390474, w: 0.9921592}
+      scale: {x: 1.0000002, y: 1.0000005, z: 0.9999999}
+    - name: Bone_Hair042_M
+      parentName: Bone_Hair041_M
+      position: {x: 0.00000003544518, y: 0.02758486, z: 0.000000066204635}
+      rotation: {x: -0.08715554, y: 0.000005036592, z: 0.00000039767468, w: 0.9961948}
+      scale: {x: 1.0000008, y: 1.0000007, z: 1.0000001}
+    - name: Bone_Hair043_M
+      parentName: Bone_Hair039_M
+      position: {x: -0.020428678, y: 0.01882397, z: -0.00013182579}
+      rotation: {x: -0.1268936, y: -0.19600861, z: 0.036221925, w: 0.97168237}
+      scale: {x: 1.0000011, y: 1.0000008, z: 0.9999997}
+    - name: Bone_Hair044_M
+      parentName: Bone_Hair043_M
+      position: {x: -0.00000009821474, y: 0.027144454, z: -0.000000012986173}
+      rotation: {x: -0.06551391, y: -0.0000022947786, z: -0.0000002533197, w: 0.9978517}
+      scale: {x: 1.0000002, y: 1.0000005, z: 1}
+    - name: Bone_Hair045_L
+      parentName: Bip001Head
+      position: {x: 0.059911244, y: 0.09470985, z: 0.04078492}
+      rotation: {x: 0.36891153, y: 0.15564965, z: 0.9147367, w: 0.05416991}
+      scale: {x: 1, y: 1.0000002, z: 0.99999714}
+    - name: Bone_Hair046_L
+      parentName: Bone_Hair045_L
+      position: {x: 0.0000000066502195, y: 0.026036594, z: 0.00000005280434}
+      rotation: {x: -0.07522574, y: 0.005534141, z: 0.07314576, w: 0.99446476}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1}
+    - name: Bone_Hair047_L
+      parentName: Bone_Hair046_L
+      position: {x: 7.2093206e-11, y: 0.033409514, z: 0.00000010800035}
+      rotation: {x: -0.08164849, y: 0.005746547, z: 0.07295615, w: 0.99397075}
+      scale: {x: 1, y: 1.0000004, z: 1.0000002}
+    - name: Bone_Hair048_R
+      parentName: Bip001Head
+      position: {x: 0.05192541, y: 0.08790323, z: -0.05136976}
+      rotation: {x: 0.9581969, y: -0.040461745, z: 0.24840555, w: -0.13607499}
+      scale: {x: 1, y: 0.9999997, z: 0.99999374}
+    - name: Bone_Hair050_R
+      parentName: Bone_Hair048_R
+      position: {x: 0.011499333, y: 0.022019224, z: -0.0027209916}
+      rotation: {x: -0.072515644, y: 0.1228838, z: -0.07000563, w: 0.9872894}
+      scale: {x: 1.0000005, y: 1.0000007, z: 0.99999976}
+    - name: Bone_Hair051_R
+      parentName: Bone_Hair050_R
+      position: {x: -0.00000011449921, y: 0.033068206, z: -0.00000000599111}
+      rotation: {x: -0.081649356, y: -0.0057457522, z: -0.07295624, w: 0.9939707}
+      scale: {x: 1.0000006, y: 1.0000013, z: 0.99999976}
+    - name: Bone_Hair052_R
+      parentName: Bone_Hair048_R
+      position: {x: -0.012636778, y: 0.03142796, z: -0.00054127054}
+      rotation: {x: -0.11488637, y: -0.036210947, z: -0.009113039, w: 0.9926766}
+      scale: {x: 1.0000002, y: 1.0000011, z: 0.9999997}
+    - name: Bone_Hair053_R
+      parentName: Bone_Hair052_R
+      position: {x: 0.000000029079192, y: 0.039064966, z: 0.00000033987862}
+      rotation: {x: -0.09868085, y: -0.0049170465, z: -0.04951476, w: 0.9938743}
+      scale: {x: 1.0000005, y: 1.0000011, z: 0.99999976}
+    - name: Bone_Hair054_L
+      parentName: Bip001Head
+      position: {x: 0.082010284, y: 0.07582356, z: 0.022544835}
+      rotation: {x: 0.5338056, y: 0.051768146, z: 0.8184695, w: 0.2061049}
+      scale: {x: 1.0000007, y: 1.0000006, z: 1.0000005}
+    - name: Bone_Hair055_L
+      parentName: Bone_Hair054_L
+      position: {x: 0.00000024438694, y: 0.03640547, z: 0.00000019013834}
+      rotation: {x: -0.06100505, y: -0.0045650783, z: -0.07840603, w: 0.99504274}
+      scale: {x: 1.0000001, y: 0.99999994, z: 0.99999994}
+    - name: Bone_Hair056_L
+      parentName: Bip001Head
+      position: {x: 0.03926227, y: 0.10722227, z: 0.05848563}
+      rotation: {x: 0.22721854, y: 0.31119028, z: 0.8859843, w: 0.25800055}
+      scale: {x: 1.0000001, y: 1.0000002, z: 0.9999997}
+    - name: Bone_Hair057_L
+      parentName: Bone_Hair056_L
+      position: {x: -0.00000001626967, y: 0.031568535, z: 0.000000034747952}
+      rotation: {x: 0.00000035762784, y: -0.00000056624407, z: -0.18727124, w: 0.98230827}
+      scale: {x: 1.0000004, y: 0.9999996, z: 1}
+    - name: Bone_Hair058_R
+      parentName: Bip001Head
+      position: {x: 0.025831385, y: 0.095365815, z: -0.070144035}
+      rotation: {x: 0.88313866, y: -0.27676052, z: 0.21253356, w: -0.31352708}
+      scale: {x: 1.0000004, y: 1.0000004, z: 1}
+    - name: Bone_Hair059_R
+      parentName: Bone_Hair058_R
+      position: {x: -0.00000001538523, y: 0.030843703, z: 0.0000000117546115}
+      rotation: {x: -0.031468507, y: -0.00454992, z: -0.14298357, w: -0.98921424}
+      scale: {x: 1.0000004, y: 0.9999997, z: 1.0000001}
+    - name: Bone_Hair062_M
+      parentName: Bip001Head
+      position: {x: 0.040496048, y: 0.13394494, z: -0.015545436}
+      rotation: {x: 0.06544725, y: 0.83705544, z: -0.16926362, w: 0.516144}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000002}
+    - name: Bone_Hair063_M
+      parentName: Bone_Hair062_M
+      position: {x: 0.000000053652037, y: 0.02177092, z: 0.00000018113941}
+      rotation: {x: -0.59909624, y: -0.00000038743013, z: 0.15031691, w: 0.7864404}
+      scale: {x: 1, y: 1.0000002, z: 1.0000001}
+    - name: Bone_Hair068_L
+      parentName: Bip001Head
+      position: {x: 0.018184694, y: 0.065932184, z: 0.05417129}
+      rotation: {x: 0.20050375, y: -0.009039094, z: 0.9791362, w: 0.031762503}
+      scale: {x: 1.0000045, y: 1.0000004, z: 1}
+    - name: Bone_Hair073_L
+      parentName: Bone_Hair068_L
+      position: {x: 0.0068693445, y: 0.03204595, z: -0.00000030583658}
+      rotation: {x: 0.025758063, y: -0.00092620385, z: 0.035939235, w: 0.99902153}
+      scale: {x: 1, y: 0.99999976, z: 0.99999994}
+    - name: Bone_Hair074_L
+      parentName: Bone_Hair073_L
+      position: {x: -0.000000013830885, y: 0.040609654, z: 0.00000006319354}
+      rotation: {x: 0.025967514, y: -0.0009977585, z: 0.04115104, w: 0.998815}
+      scale: {x: 1.0000002, y: 1.0000002, z: 0.9999998}
+    - name: Bone_Hair075_L
+      parentName: Bone_Hair074_L
+      position: {x: -0.000000038527922, y: 0.04544683, z: -0.0000000062283743}
+      rotation: {x: 0.04315943, y: -0.00088245864, z: 0.14046824, w: 0.98914367}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000002}
+    - name: Bone_Hair076_L
+      parentName: Bone_Hair075_L
+      position: {x: -0.00000025617743, y: 0.049043603, z: -0.0000001668328}
+      rotation: {x: 0.11023426, y: 0.008032819, z: 0.12604965, w: 0.98584753}
+      scale: {x: 0.9999998, y: 0.9999998, z: 1.0000001}
+    - name: Bone_Hair069_L
+      parentName: Bone_Hair068_L
+      position: {x: -0.0075122877, y: 0.027684502, z: 0.018014528}
+      rotation: {x: -0.058917556, y: 0.00008275065, z: 0.053375896, w: 0.9968349}
+      scale: {x: 1, y: 0.9999995, z: 1}
+    - name: Bone_Hair070_L
+      parentName: Bone_Hair069_L
+      position: {x: -0.000000037849645, y: 0.03838788, z: 0.00000006385916}
+      rotation: {x: 0.113865845, y: -0.00081951043, z: -0.06731679, w: 0.9912126}
+      scale: {x: 0.9999998, y: 0.9999999, z: 0.9999998}
+    - name: Bone_Hair071_L
+      parentName: Bone_Hair070_L
+      position: {x: -0.00000006088299, y: 0.0411508, z: 0.000000002346657}
+      rotation: {x: 0.11132857, y: 0.025195055, z: -0.20081179, w: 0.97295725}
+      scale: {x: 1.0000002, y: 1.0000006, z: 1.0000004}
+    - name: Bone_Hair078_R
+      parentName: Bip001Head
+      position: {x: -0.0064263158, y: 0.0675056, z: -0.064194605}
+      rotation: {x: 0.97913593, y: -0.031762265, z: 0.20050487, w: 0.009040374}
+      scale: {x: 1.0000048, y: 1.0000007, z: 1.0000002}
+    - name: Bone_Hair082_R
+      parentName: Bone_Hair078_R
+      position: {x: -0.00000013734662, y: 0.0320459, z: -0.0051069665}
+      rotation: {x: -0.0108403545, y: 0.0022466353, z: -0.03601671, w: 0.9992899}
+      scale: {x: 1, y: 0.99999994, z: 0.9999998}
+    - name: Bone_Hair083_R
+      parentName: Bone_Hair082_R
+      position: {x: 0.00000007737415, y: 0.040609937, z: -0.00000029446448}
+      rotation: {x: 0.008452581, y: 0.0017208916, z: -0.041199848, w: 0.99911374}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: Bone_Hair084_R
+      parentName: Bone_Hair083_R
+      position: {x: 0.00000015676585, y: 0.045446403, z: 0.00000029229022}
+      rotation: {x: 0.18755412, y: 0.010698615, z: -0.2835397, w: 0.9403798}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000002}
+    - name: Bone_Hair085_R
+      parentName: Bone_Hair084_R
+      position: {x: 0.00000032120312, y: 0.05407051, z: -0.00000023451464}
+      rotation: {x: 0.10959889, y: -0.014289158, z: -0.06978201, w: 0.99142045}
+      scale: {x: 1.0000001, y: 0.99999946, z: 1.0000002}
+    - name: Bone_Hair079_R
+      parentName: Bone_Hair078_R
+      position: {x: 0.003941739, y: 0.035822764, z: 0.014174185}
+      rotation: {x: -0.00042504462, y: 0.007824566, z: 0.05179117, w: 0.99862725}
+      scale: {x: 1.0000001, y: 0.99999994, z: 0.9999998}
+    - name: Bone_Hair080_R
+      parentName: Bone_Hair079_R
+      position: {x: 0.000000020418986, y: 0.038772773, z: 0.00000015158626}
+      rotation: {x: 0.00000012689269, y: 0.000000035390254, z: 0.000000014024634, w: 1}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1}
+    - name: Bone_Piao055_R
+      parentName: Bip001Head
+      position: {x: 0.010910827, y: 0.003620408, z: -0.04759425}
+      rotation: {x: 0.0000052634937, y: 0.97025716, z: 0.00000054450595, w: -0.24207665}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Bone_Hair001_L
+      parentName: Bip001Head
+      position: {x: -0.06033411, y: 0.05989603, z: 0.035850123}
+      rotation: {x: 0.58824944, y: -0.013125524, z: -0.808568, w: 0.0028774212}
+      scale: {x: 0.9999998, y: 1, z: 1.0000002}
+    - name: Bone_Hair008_L
+      parentName: Bone_Hair001_L
+      position: {x: 0.000000064518645, y: 0.036983736, z: -0.0000001573098}
+      rotation: {x: 0.04830359, y: -0.0000020840089, z: -0, w: 0.9988327}
+      scale: {x: 0.9999991, y: 1.0000006, z: 0.99999994}
+    - name: Bone_Hair009_L
+      parentName: Bone_Hair008_L
+      position: {x: 0.000000004954374, y: 0.042047624, z: -0.0000000100915765}
+      rotation: {x: 0.1407559, y: -0.00000020171683, z: -0.000000612133, w: 0.99004436}
+      scale: {x: 0.9999999, y: 0.9999997, z: 0.9999998}
+    - name: Bone_Hair011_L
+      parentName: Bone_Hair009_L
+      position: {x: 0.000000016135372, y: 0.049597397, z: -0.00000012800095}
+      rotation: {x: 0.11787963, y: 0.0000005826686, z: -0.00000064792516, w: 0.9930279}
+      scale: {x: 1, y: 1.0000002, z: 1.0000002}
+    - name: Bone_Hair012_L
+      parentName: Bone_Hair011_L
+      position: {x: -0.0000000050284275, y: 0.059790358, z: -0.00000011613472}
+      rotation: {x: -0.01806294, y: 0.0000016612746, z: 0.0000016280272, w: 0.99983686}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000005}
+    - name: Bone_Hair018_L
+      parentName: Bone_Hair009_L
+      position: {x: 0.034827944, y: 0.05305042, z: 0.0008316567}
+      rotation: {x: 0.11711669, y: 0.013389812, z: -0.11279227, w: 0.98660135}
+      scale: {x: 1, y: 1.0000005, z: 1.0000004}
+    - name: Bone_Hair019_L
+      parentName: Bone_Hair018_L
+      position: {x: 0.000000017336454, y: 0.05374343, z: -0.000000051308557}
+      rotation: {x: 0.00000029057264, y: -0.00000014994293, z: -0.00000007916242, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000005}
+    - name: Bip001LClavicle
+      parentName: Bip001Spine2
+      position: {x: -0.034755383, y: 0.16201627, z: 0.024067769}
+      rotation: {x: -0.0002825032, y: 0.7071069, z: 0.70710665, w: -0.00028019096}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000002}
+    - name: Bip001LUpperArm
+      parentName: Bip001LClavicle
+      position: {x: -0.000000023167205, y: 0.07064104, z: -0.000000008513154}
+      rotation: {x: -0.019275254, y: -0.0724021, z: 0.00009525527, w: 0.9971893}
+      scale: {x: 0.9999998, y: 0.99999994, z: 1.0000001}
+    - name: Bip001LForearm
+      parentName: Bip001LUpperArm
+      position: {x: -0.000000017888937, y: 0.22090183, z: -0.000000031604056}
+      rotation: {x: 0.013749774, y: 0.0017560861, z: 0.03524378, w: 0.9992826}
+      scale: {x: 1.0000002, y: 1.0000007, z: 1.0000001}
+    - name: Bip001LHand
+      parentName: Bip001LForearm
+      position: {x: 0.000000024250355, y: 0.21920116, z: 0.000000013611616}
+      rotation: {x: -0.69708127, y: -0.28775078, z: -0.55854136, w: -0.34541106}
+      scale: {x: 0.9999996, y: 1.0000002, z: 1}
+    - name: Bip001LFinger0
+      parentName: Bip001LHand
+      position: {x: 0.0027480924, y: -0.0031521288, z: -0.0048277397}
+      rotation: {x: 0.75795746, y: 0.4425682, z: -0.3532938, w: -0.3237551}
+      scale: {x: 1.0000007, y: 1.0000008, z: 1.0000004}
+    - name: Bip001LFinger01
+      parentName: Bip001LFinger0
+      position: {x: 0.000000053830966, y: 0.046975832, z: -0.0000000014371226}
+      rotation: {x: -0.0000016987316, y: -0.0000008046623, z: -0.032506302, w: 0.9994716}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000001}
+    - name: Bip001LFinger02
+      parentName: Bip001LFinger01
+      position: {x: -0.00000003253372, y: 0.021703951, z: 0.000000031932455}
+      rotation: {x: -0.00000003713817, y: 0.00000063401745, z: -0.008008881, w: 0.99996793}
+      scale: {x: 1.0000004, y: 1.0000004, z: 1.0000001}
+    - name: Bip001LFinger1
+      parentName: Bip001LHand
+      position: {x: -0.0028862925, y: 0.058391903, z: -0.025023205}
+      rotation: {x: -0.6927642, y: 0.013082215, z: 0.10058989, w: 0.7139946}
+      scale: {x: 1.0000001, y: 1.0000006, z: 1.0000008}
+    - name: Bip001LFinger11
+      parentName: Bip001LFinger1
+      position: {x: 0.000000050743854, y: 0.029253323, z: -0.00000002431752}
+      rotation: {x: 0.00000044703464, y: 0.00000037997944, z: -0.04071717, w: 0.9991708}
+      scale: {x: 0.9999998, y: 1.0000001, z: 1}
+    - name: Bip001LFinger12
+      parentName: Bip001LFinger11
+      position: {x: -0.00000006460228, y: 0.022033721, z: 0.000000020050713}
+      rotation: {x: -0.00000007203027, y: 0.00000039237426, z: -0.060274053, w: 0.9981819}
+      scale: {x: 0.9999998, y: 1.0000002, z: 1.0000002}
+    - name: Bip001LFinger2
+      parentName: Bip001LHand
+      position: {x: -0.004480775, y: 0.059567094, z: -0.010141802}
+      rotation: {x: -0.70821774, y: 0.02797548, z: -0.4600789, w: 0.534764}
+      scale: {x: 0.99999994, y: 1.0000005, z: 1.0000006}
+    - name: Bip001LFinger21
+      parentName: Bip001LFinger2
+      position: {x: -0.00000003337355, y: 0.033962656, z: 0.000000007558234}
+      rotation: {x: 0.00000047683676, y: 0.0000003464517, z: -0.035913162, w: 0.99935496}
+      scale: {x: 0.99999946, y: 1.0000008, z: 1.0000004}
+    - name: Bip001LFinger22
+      parentName: Bip001LFinger21
+      position: {x: 0.0000000621672, y: 0.024433725, z: -0.00000002254775}
+      rotation: {x: -0.000000112168834, y: -0.00000083879326, z: -0.09768014, w: 0.9952179}
+      scale: {x: 1.0000001, y: 1.000001, z: 1.0000006}
+    - name: Bip001LFinger3
+      parentName: Bip001LHand
+      position: {x: -0.0033746287, y: 0.058472365, z: 0.0039355806}
+      rotation: {x: -0.67257285, y: 0.063493595, z: -0.5111945, w: 0.5313139}
+      scale: {x: 0.9999997, y: 1.0000004, z: 1.0000004}
+    - name: Bip001LFinger31
+      parentName: Bip001LFinger3
+      position: {x: -0.000000031405996, y: 0.029565105, z: 2.9672112e-10}
+      rotation: {x: 0.0000013411037, y: 0.0000040903665, z: -0.03615531, w: 0.99934626}
+      scale: {x: 0.9999996, y: 1.000001, z: 1.0000002}
+    - name: Bip001LFinger32
+      parentName: Bip001LFinger31
+      position: {x: -9.679596e-10, y: 0.021251008, z: -0.0000000029117824}
+      rotation: {x: 0.0000008801961, y: -0.0000038062317, z: -0.16361085, w: 0.98652494}
+      scale: {x: 0.9999997, y: 1.0000012, z: 1.0000008}
+    - name: Bip001LFinger4
+      parentName: Bip001LHand
+      position: {x: 0.001066249, y: 0.05607847, z: 0.016391946}
+      rotation: {x: -0.64368415, y: 0.09296186, z: -0.5480845, w: 0.5259585}
+      scale: {x: 1, y: 1.0000008, z: 1.0000006}
+    - name: Bip001LFinger41
+      parentName: Bip001LFinger4
+      position: {x: 0.00000002467407, y: 0.020948838, z: -0.000000010036325}
+      rotation: {x: -0.0000030696378, y: 0.0000016577534, z: -0.03469555, w: 0.99939793}
+      scale: {x: 0.9999996, y: 1.0000002, z: 0.9999997}
+    - name: Bip001LFinger42
+      parentName: Bip001LFinger41
+      position: {x: -0.00000005155213, y: 0.017285887, z: 0.000000024623294}
+      rotation: {x: 0.000000216057, y: -0.000000051356306, z: -0.16556291, w: 0.98619926}
+      scale: {x: 0.9999996, y: 1.0000007, z: 1.0000001}
+    - name: Bip001LForeTwist
+      parentName: Bip001LForearm
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.00000007383487, y: -0.037042845, z: -0.000000090502, w: 0.99931365}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: Bip001LForeTwist1
+      parentName: Bip001LForeTwist
+      position: {x: -0.0000000025708329, y: 0.10960062, z: -0.00000014134638}
+      rotation: {x: 0.00000035058596, y: -0.037043117, z: 0.0000000427565, w: 0.99931365}
+      scale: {x: 1, y: 0.9999998, z: 1}
+    - name: Bone_HandTwist_L
+      parentName: Bip001LForeTwist1
+      position: {x: -0.00000022734602, y: 0.0849996, z: 0.00000015028023}
+      rotation: {x: -0.00000071456554, y: 0.0000013262029, z: 0.00000026223847, w: 1}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1}
+    - name: Bip001_L_Elbow_F
+      parentName: Bip001LForearm
+      position: {x: -0.0000000378249, y: -0.000000062056905, z: 0.000000109627614}
+      rotation: {x: 0.0000026416837, y: -0.0000033513631, z: 0.66079974, w: 0.75056225}
+      scale: {x: 0.99999994, y: 0.9999998, z: 1}
+    - name: Bip001_L_Elbow_B
+      parentName: Bip001LForearm
+      position: {x: -0.00000001002565, y: -0.00000010099781, z: 0.00000006707403}
+      rotation: {x: 0.0000037222317, y: -0.0000043005653, z: 0.6607997, w: 0.7505623}
+      scale: {x: 0.99999994, y: 0.9999998, z: 1}
+    - name: Bone_Piao011_L
+      parentName: Bip001LForearm
+      position: {x: 0.003693118, y: 0.10351689, z: 0.03171545}
+      rotation: {x: -0.29362592, y: 0.0072489674, z: -0.008696622, w: 0.9558534}
+      scale: {x: 1, y: 1.0000005, z: 0.999999}
+    - name: Bip001LUpArmTwist
+      parentName: Bip001LUpperArm
+      position: {x: -1.1432953e-10, y: 0.00000017544683, z: 0.00000025635597}
+      rotation: {x: -0.00000011920926, y: -0.072381645, z: -0.00000010564506, w: -0.99737704}
+      scale: {x: 1.0000001, y: 1.0000005, z: 1.0000001}
+    - name: Bip001LUpArmTwist1
+      parentName: Bip001LUpArmTwist
+      position: {x: -0.000000028729593, y: 0.07363396, z: -0.0000001611037}
+      rotation: {x: -0.00000018822168, y: -0.023904493, z: 0.000000088734616, w: 0.99971426}
+      scale: {x: 1.0000001, y: 1.0000007, z: 1.0000004}
+    - name: Bip001LUpArmTwist2
+      parentName: Bip001LUpArmTwist1
+      position: {x: 0.000000018575987, y: 0.07363391, z: 0.000000011780391}
+      rotation: {x: 0.00000020670632, y: 0.023904264, z: 0.00000014567748, w: -0.9997143}
+      scale: {x: 1.0000001, y: 0.9999998, z: 1.0000001}
+    - name: Bone_Piao027_L
+      parentName: Bip001LUpperArm
+      position: {x: 0.0005494849, y: -0.031079017, z: 0.013894577}
+      rotation: {x: 0.60257715, y: -0.26629293, z: -0.70685154, w: 0.25758436}
+      scale: {x: 0.9999996, y: 1.0000013, z: 1.0000004}
+    - name: Bone_Piao029_L
+      parentName: Bip001LClavicle
+      position: {x: 0.040394135, y: 0.034425657, z: 0.0043023983}
+      rotation: {x: 0.3386497, y: -0.3199336, z: 0.53561556, w: -0.70432585}
+      scale: {x: 0.99999994, y: 1, z: 0.9999997}
+    - name: Bone_Piao032_L
+      parentName: Bone_Piao029_L
+      position: {x: 0.012567986, y: -0.00000031203945, z: 0.000000020275424}
+      rotation: {x: -0.7071067, y: 0.00000093877316, z: 0.70710695, w: -0.0000008046627}
+      scale: {x: 0.99999946, y: 0.999999, z: 0.9999991}
+    - name: Bone_Piao030_L
+      parentName: Bone_Piao029_L
+      position: {x: 0.000000051959017, y: 0.039534755, z: -0.0000000124295285}
+      rotation: {x: -0.058367305, y: 0.0000007450578, z: 0.000000111758666, w: 0.99829525}
+      scale: {x: 0.9999998, y: 1.0000005, z: 1.0000001}
+    - name: Bone_Piao033_L
+      parentName: Bone_Piao030_L
+      position: {x: 0.012567987, y: -0.00000014221823, z: 0.00000012859996}
+      rotation: {x: -0.7071068, y: -0.00000008568168, z: 0.7071068, w: -0.00000033155084}
+      scale: {x: 0.9999991, y: 0.999999, z: 0.9999991}
+    - name: Bone_Piao031_L
+      parentName: Bone_Piao030_L
+      position: {x: 0.00000003194704, y: 0.046481226, z: 0.00000035516703}
+      rotation: {x: -0.029351074, y: 0.0000037117957, z: -0.0000003645876, w: 0.99956924}
+      scale: {x: 0.99999994, y: 1.0000006, z: 1.0000005}
+    - name: Bone_Piao016_L
+      parentName: Bone_Piao031_L
+      position: {x: 0.033753406, y: 0.049187444, z: -0.015758216}
+      rotation: {x: -0.010752946, y: -0.00075518526, z: -0.017190937, w: 0.9997942}
+      scale: {x: 0.9999991, y: 0.9999997, z: 0.9999992}
+    - name: Bone_Piao017_L
+      parentName: Bone_Piao016_L
+      position: {x: -0.00000001737362, y: 0.07047539, z: -0.000000019394527}
+      rotation: {x: 0.000000285916, y: 0.0000006790505, z: 0.00000011223527, w: 1}
+      scale: {x: 0.99999994, y: 1.0000004, z: 1.0000001}
+    - name: Bone_Piao018_L
+      parentName: Bone_Piao017_L
+      position: {x: 0.000000005955906, y: 0.08624325, z: -0.00000007845743}
+      rotation: {x: -0.00000025331937, y: 0.0000017659038, z: -0.00000020078524, w: 1}
+      scale: {x: 0.99999994, y: 1.0000005, z: 1.0000007}
+    - name: Bone_Piao019_L
+      parentName: Bone_Piao018_L
+      position: {x: 0.000000011824704, y: 0.08631162, z: 0.00000012955829}
+      rotation: {x: 0.0000001890577, y: 0.0000028944914, z: 0.00000018942987, w: 1}
+      scale: {x: 0.99999994, y: 1.0000006, z: 1.0000007}
+    - name: Bone_Piao034_L
+      parentName: Bone_Piao031_L
+      position: {x: 0.012567968, y: 0.000000027170335, z: -0.000000071952144}
+      rotation: {x: -0.7071066, y: -0.0000002973556, z: 0.70710695, w: -0.00000027006345}
+      scale: {x: 1.0000004, y: 1.0000001, z: 1.0000004}
+    - name: Bone_Piao012_L
+      parentName: Bone_Piao031_L
+      position: {x: -0.047623497, y: 0.049373753, z: -0.0054410957}
+      rotation: {x: 0.0015128491, y: -0.048335206, z: 0.08055271, w: 0.99557656}
+      scale: {x: 1.0000004, y: 1.0000006, z: 1.0000007}
+    - name: Bone_Piao013_L
+      parentName: Bone_Piao012_L
+      position: {x: 0.000000026375105, y: 0.07303899, z: 0.000000021326821}
+      rotation: {x: 0.028779987, y: 0.00000049918873, z: -0.000000084772154, w: 0.9995858}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000005}
+    - name: Bone_Piao014_L
+      parentName: Bone_Piao013_L
+      position: {x: -0.0000000114032215, y: 0.086243816, z: -0.00000011067412}
+      rotation: {x: 0.028807186, y: 0.000005369662, z: 0.00000014239781, w: 0.99958503}
+      scale: {x: 1.0000001, y: 1.0000006, z: 1.0000005}
+    - name: Bone_Piao015_L
+      parentName: Bone_Piao014_L
+      position: {x: 0.0000000138880365, y: 0.08631182, z: 0.000000020217799}
+      rotation: {x: 0.028807376, y: 0.0000010796019, z: 0.00000040119806, w: 0.999585}
+      scale: {x: 1, y: 1.0000002, z: 1.0000007}
+    - name: Bone_Piao024_L
+      parentName: Bone_Piao015_L
+      position: {x: 0.000000023193223, y: 0.0834775, z: 0.000000017327228}
+      rotation: {x: 0.028809031, y: 0.0000006158356, z: -0.0000029903438, w: 0.9995849}
+      scale: {x: 1, y: 1.0000007, z: 1.0000007}
+    - name: Bone_Piao025_L
+      parentName: Bone_Piao024_L
+      position: {x: -0.00000012858179, y: 0.093662895, z: -0.00000012408763}
+      rotation: {x: 0.028805524, y: 0.0000012367964, z: 0.0000014156103, w: 0.9995851}
+      scale: {x: 0.9999985, y: 0.9999971, z: 0.9999965}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
